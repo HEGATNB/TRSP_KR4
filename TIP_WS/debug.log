@@ -1,0 +1,58 @@
+[INFO] Переход в папку: C:\Users\DELL\Desktop\TIP_PROJ\TIP_KR4\TIP_WS 
+[INFO] Переход в папку: C:\Users\DELL\Desktop\TIP_PROJ\TIP_KR4\TIP_WS 
+[MENU] Выбран пункт 2 
+[2] Начало настройки миграций 
+[2] venv активирован 
+[2] test.db удален 
+[2] Структура проекта OK 
+[2] Alembic уже инициализирован 
+[2] Создание миграций... 
+[2] Миграции применены 
+[2] Добавление тестовых данных... 
+[2] Настройка миграций завершена 
+[MENU] Выбран пункт 3 
+[3] Начало проверки поля description 
+[3] test.db найден 
+[3] Запуск Python скрипта для проверки БД 
+[INFO] Переход в папку: C:\Users\DELL\Desktop\TIP_PROJ\TIP_KR4\TIP_WS 
+[MENU] Выбран пункт 3 
+[3] Начало проверки поля description 
+[3] test.db найден 
+[3] Запуск Python скрипта для проверки БД 
+[INFO] Переход в папку: C:\Users\DELL\Desktop\TIP_PROJ\TIP_KR4\TIP_WS 
+[MENU] Выбран пункт 1 
+[1] Начало установки зависимостей 
+[1] requirements.txt найден 
+[1] Python найден 
+[1] Виртуальное окружение уже существует 
+[1] Активация виртуального окружения... 
+[1] activate.bat выполнен 
+[1] Путь к python после активации: 
+C:\Users\DELL\Desktop\TIP_PROJ\TIP_KR4\TIP_WS\venv\Scripts\python.exe
+C:\Program Files\PyManager\python.exe
+C:\Users\DELL\AppData\Local\Microsoft\WindowsApps\python.exe
+[1] Установка зависимостей... 
+[1] Зависимости успешно установлены 
+[1] Завершение установки зависимостей 
+[MENU] Выбран пункт 2 
+[2] Начало настройки миграций 
+[2] venv активирован 
+[2] alembic найден 
+[2] test.db удален 
+[2] Alembic уже инициализирован 
+[2] Создание миграций... 
+[2] Миграции применены 
+[2] Добавление тестовых данных... 
+[2] Настройка миграций завершена 
+[MENU] Выбран пункт 3 
+[3] Начало проверки поля description 
+[3] test.db найден 
+[3] Запуск Python скрипта 
+[INFO] Переход в папку: C:\Users\DELL\Desktop\TIP_PROJ\TIP_KR4\TIP_WS 
+[MENU] Выбран пункт 4 
+[4] Начало запуска всех тестов 
+[4] venv активирован 
+[MENU] Выбран пункт 5 
+[MENU] Выбран пункт 5 
+[MENU] Выбран пункт 6 
+[MENU] Выбран пункт 7 
